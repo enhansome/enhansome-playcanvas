@@ -15,11 +15,11 @@
             "id": 19696006,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T02:14:12Z",
-            "open_issues": 508,
+            "last_commit": "2026-11-29T02:15:16Z",
+            "open_issues": 509,
             "owner": "playcanvas",
             "repo": "engine",
-            "stars": 17386,
+            "stars": 17400,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -58,7 +58,7 @@
             "open_issues": 119,
             "owner": "playcanvas",
             "repo": "supersplat",
-            "stars": 10742,
+            "stars": 10748,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -88,7 +88,7 @@
             "open_issues": 26,
             "owner": "playcanvas",
             "repo": "splat-transform",
-            "stars": 1456,
+            "stars": 1457,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -146,7 +146,7 @@
             "open_issues": 22,
             "owner": "playcanvas",
             "repo": "react",
-            "stars": 553,
+            "stars": 554,
             "topics": [
               "3d",
               "gaussian",
@@ -204,7 +204,7 @@
             "id": 1015482944,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-26T16:12:15Z",
+            "last_commit": "2026-11-28T17:48:07Z",
             "open_issues": 4,
             "owner": "playcanvas",
             "repo": "create-playcanvas",
@@ -297,7 +297,7 @@
             "open_issues": 137,
             "owner": "recastnavigation",
             "repo": "recastnavigation",
-            "stars": 8259,
+            "stars": 8266,
             "topics": [
               "ai",
               "crowd-simulation",
@@ -584,7 +584,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:41:43.058Z",
+    "last_updated": "2026-11-29T03:41:00.153Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome PlayCanvas assets, resources, and more.",

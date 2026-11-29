@@ -31,13 +31,13 @@
 
 ## PlayCanvas Products
 
-* [PlayCanvas Engine](https://github.com/playcanvas/engine) ⭐ 17,386 | 🐛 508 | 🌐 JavaScript | 📅 2026-11-28 - Open source JavaScript graphics application framework.
-* [SuperSplat](https://github.com/playcanvas/supersplat) ⭐ 10,742 | 🐛 119 | 🌐 TypeScript | 📅 2026-11-27 - Open source editor for 3D Gaussian Splats.
-* [SplatTransform](https://github.com/playcanvas/splat-transform) ⭐ 1,456 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-25 - Open source CLI tool and library for processing and converting 3D Gaussian Splats.
+* [PlayCanvas Engine](https://github.com/playcanvas/engine) ⭐ 17,400 | 🐛 509 | 🌐 JavaScript | 📅 2026-11-29 - Open source JavaScript graphics application framework.
+* [SuperSplat](https://github.com/playcanvas/supersplat) ⭐ 10,748 | 🐛 119 | 🌐 TypeScript | 📅 2026-11-27 - Open source editor for 3D Gaussian Splats.
+* [SplatTransform](https://github.com/playcanvas/splat-transform) ⭐ 1,457 | 🐛 26 | 🌐 TypeScript | 📅 2026-11-25 - Open source CLI tool and library for processing and converting 3D Gaussian Splats.
 * [PCUI](https://github.com/playcanvas/pcui) ⭐ 796 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-11 - Open source front-end framework used by the PlayCanvas toolset.
-* [PlayCanvas React](https://github.com/playcanvas/react) ⭐ 553 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-11 - Open source React wrapper for the PlayCanvas Engine.
+* [PlayCanvas React](https://github.com/playcanvas/react) ⭐ 554 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-11 - Open source React wrapper for the PlayCanvas Engine.
 * [PlayCanvas Web Components](https://github.com/playcanvas/web-components) ⭐ 114 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-24 - Open source Web Components wrapper for the PlayCanvas Engine.
-* [create-playcanvas](https://github.com/playcanvas/create-playcanvas) ⭐ 63 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-26 - CLI that scaffolds a Vite-powered PlayCanvas project with TypeScript.
+* [create-playcanvas](https://github.com/playcanvas/create-playcanvas) ⭐ 63 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-28 - CLI that scaffolds a Vite-powered PlayCanvas project with TypeScript.
 * [Texture Tool](https://github.com/playcanvas/texture-tool) ⭐ 17 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-06 - Open source tool for reprojecting textures.
 * [PlayCanvas Editor](https://playcanvas.com/) - Browser-based editor for creating 3D web applications.
 * [Model Viewer](https://playcanvas.com/model-viewer) - Open source model viewer for viewing glTF and PLY (3D Gaussian Splats) files.
@@ -75,7 +75,7 @@
 ## Extensions and Utilities
 
 * [tween.js](https://github.com/tweenjs/tween.js/) ⭐ 10,165 | 🐛 11 | 🌐 TypeScript | 📅 2026-11-27 - Popular JavaScript tweening library that integrates easily with PlayCanvas.
-* [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast](https://github.com/recastnavigation/recastnavigation) ⭐ 8,259 | 🐛 137 | 🌐 C++ | 📅 2026-02-27 for PlayCanvas.
+* [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast](https://github.com/recastnavigation/recastnavigation) ⭐ 8,266 | 🐛 137 | 🌐 C++ | 📅 2026-02-27 for PlayCanvas.
 * [playcanvas-ar](https://github.com/playcanvas/playcanvas-ar) ⭐ 260 | 🐛 11 | 🌐 JavaScript | 📅 2022-02-02 - Marker-based AR solution built on ARToolkit.
 * [playcanvas-tween](https://github.com/playcanvas/playcanvas-tween) ⭐ 68 | 🐛 15 | 🌐 JavaScript | 📅 2025-01-30 - Officially supported tween animation plugin.
 * [playcanvas-spine](https://github.com/playcanvas/playcanvas-spine) ⭐ 53 | 🐛 4 | 🌐 JavaScript | 📅 2026-10-09 - Spine plugin for PlayCanvas for 2D animations.
@@ -303,4 +303,4 @@ Please see [CONTRIBUTING](https://github.com/playcanvas/awesome-playcanvas/blob/
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
