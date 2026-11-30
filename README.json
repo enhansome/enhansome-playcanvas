@@ -15,11 +15,11 @@
             "id": 19696006,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-11-29T02:15:16Z",
-            "open_issues": 509,
+            "last_commit": "2026-11-30T02:16:26Z",
+            "open_issues": 515,
             "owner": "playcanvas",
             "repo": "engine",
-            "stars": 17400,
+            "stars": 17410,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -58,7 +58,7 @@
             "open_issues": 119,
             "owner": "playcanvas",
             "repo": "supersplat",
-            "stars": 10748,
+            "stars": 10749,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -84,11 +84,11 @@
             "id": 905829672,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-25T13:56:07Z",
+            "last_commit": "2026-11-29T15:21:04Z",
             "open_issues": 26,
             "owner": "playcanvas",
             "repo": "splat-transform",
-            "stars": 1457,
+            "stars": 1456,
             "topics": [
               "3d-gaussian-splatting",
               "3dgs",
@@ -113,11 +113,11 @@
             "id": 286531410,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-11T21:26:31Z",
+            "last_commit": "2026-11-29T14:52:51Z",
             "open_issues": 23,
             "owner": "playcanvas",
             "repo": "pcui",
-            "stars": 796,
+            "stars": 797,
             "topics": [
               "pcui",
               "playcanvas",
@@ -261,10 +261,10 @@
             "language": "TypeScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-27T09:04:02Z",
-            "open_issues": 11,
+            "open_issues": 12,
             "owner": "tweenjs",
             "repo": "tween.js",
-            "stars": 10165,
+            "stars": 10166,
             "topics": [
               "animation",
               "easing",
@@ -297,7 +297,7 @@
             "open_issues": 137,
             "owner": "recastnavigation",
             "repo": "recastnavigation",
-            "stars": 8266,
+            "stars": 8283,
             "topics": [
               "ai",
               "crowd-simulation",
@@ -584,7 +584,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T03:41:00.153Z",
+    "last_updated": "2026-11-30T04:07:46.977Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome PlayCanvas assets, resources, and more.",
