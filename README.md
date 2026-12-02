@@ -31,13 +31,13 @@
 
 ## PlayCanvas Products
 
-* [PlayCanvas Engine](https://github.com/playcanvas/engine) ⭐ 17,412 | 🐛 516 | 🌐 JavaScript | 📅 2026-11-30 - Open source JavaScript graphics application framework.
-* [SuperSplat](https://github.com/playcanvas/supersplat) ⭐ 10,755 | 🐛 118 | 🌐 TypeScript | 📅 2026-11-30 - Open source editor for 3D Gaussian Splats.
-* [SplatTransform](https://github.com/playcanvas/splat-transform) ⭐ 1,456 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-30 - Open source CLI tool and library for processing and converting 3D Gaussian Splats.
+* [PlayCanvas Engine](https://github.com/playcanvas/engine) ⭐ 17,417 | 🐛 519 | 🌐 JavaScript | 📅 2026-12-01 - Open source JavaScript graphics application framework.
+* [SuperSplat](https://github.com/playcanvas/supersplat) ⭐ 10,763 | 🐛 118 | 🌐 TypeScript | 📅 2026-12-02 - Open source editor for 3D Gaussian Splats.
+* [SplatTransform](https://github.com/playcanvas/splat-transform) ⭐ 1,459 | 🐛 18 | 🌐 TypeScript | 📅 2026-12-02 - Open source CLI tool and library for processing and converting 3D Gaussian Splats.
 * [PCUI](https://github.com/playcanvas/pcui) ⭐ 797 | 🐛 23 | 🌐 TypeScript | 📅 2026-11-29 - Open source front-end framework used by the PlayCanvas toolset.
 * [PlayCanvas React](https://github.com/playcanvas/react) ⭐ 553 | 🐛 22 | 🌐 TypeScript | 📅 2026-11-11 - Open source React wrapper for the PlayCanvas Engine.
 * [PlayCanvas Web Components](https://github.com/playcanvas/web-components) ⭐ 113 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-24 - Open source Web Components wrapper for the PlayCanvas Engine.
-* [create-playcanvas](https://github.com/playcanvas/create-playcanvas) ⭐ 63 | 🐛 4 | 🌐 TypeScript | 📅 2026-11-30 - CLI that scaffolds a Vite-powered PlayCanvas project with TypeScript.
+* [create-playcanvas](https://github.com/playcanvas/create-playcanvas) ⭐ 63 | 🐛 4 | 🌐 TypeScript | 📅 2026-12-02 - CLI that scaffolds a Vite-powered PlayCanvas project with TypeScript.
 * [Texture Tool](https://github.com/playcanvas/texture-tool) ⭐ 17 | 🐛 6 | 🌐 TypeScript | 📅 2026-11-06 - Open source tool for reprojecting textures.
 * [PlayCanvas Editor](https://playcanvas.com/) - Browser-based editor for creating 3D web applications.
 * [Model Viewer](https://playcanvas.com/model-viewer) - Open source model viewer for viewing glTF and PLY (3D Gaussian Splats) files.
@@ -74,8 +74,8 @@
 
 ## Extensions and Utilities
 
-* [tween.js](https://github.com/tweenjs/tween.js/) ⭐ 10,167 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-27 - Popular JavaScript tweening library that integrates easily with PlayCanvas.
-* [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast](https://github.com/recastnavigation/recastnavigation) ⭐ 8,341 | 🐛 137 | 🌐 C++ | 📅 2026-02-27 for PlayCanvas.
+* [tween.js](https://github.com/tweenjs/tween.js/) ⭐ 10,169 | 🐛 12 | 🌐 TypeScript | 📅 2026-11-27 - Popular JavaScript tweening library that integrates easily with PlayCanvas.
+* [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast](https://github.com/recastnavigation/recastnavigation) ⭐ 8,381 | 🐛 137 | 🌐 C++ | 📅 2026-02-27 for PlayCanvas.
 * [playcanvas-ar](https://github.com/playcanvas/playcanvas-ar) ⭐ 260 | 🐛 11 | 🌐 JavaScript | 📅 2022-02-02 - Marker-based AR solution built on ARToolkit.
 * [playcanvas-tween](https://github.com/playcanvas/playcanvas-tween) ⭐ 68 | 🐛 15 | 🌐 JavaScript | 📅 2025-01-30 - Officially supported tween animation plugin.
 * [playcanvas-spine](https://github.com/playcanvas/playcanvas-spine) ⭐ 53 | 🐛 4 | 🌐 JavaScript | 📅 2026-10-09 - Spine plugin for PlayCanvas for 2D animations.
@@ -135,6 +135,7 @@
 * [DeadRise.io](https://poki.com/en/g/deadrise-io) - Fast-paced zombie shooting chaos in your browser.
 * [Disney's Hour of Code - Moana](http://partners.disney.com/hour-of-code) - Learn programming fundamentals with Disney's Moana.
 * [Euro Penalty Cup 2021](https://play.famobi.com/euro-penalty-cup-2021) - Try to hit the goal and outsmart the goalkeeper.
+* [Eye Lie](https://opengame.io/g/8whvnrwnt7) - Only you can see and noone else can know!
 * [Flappy Bird](https://playcanv.as/p/2OlkUaxF/) - Guide the bird through as many pipes as possible.
 * [Free Kick Football](https://gamesnacks.com/games/freekickfootball) - Curve the ball to score goals.
 * [Full Speed Racing](https://gamesnacks.com/games/fullspeedracing) - Drive as far as you can before the time runs out.
@@ -241,7 +242,7 @@
 * [Crysta](https://crysta.ai/) - Turn your favorite moments into exquisite, full-color 3D keepsakes.
 * [CyArk](https://www.cyark.org/projects/civita-antigravity/overview) - Explore sites of historical significance in 3D.
 * [DiffStudio](https://diffstudio.co) - Create digital twins of e-commerce products.
-* [Echo-2 Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
+* [Echo Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
 * [Form Chasers](https://formchasers.com/) - A community site for sharing scans of vehicles.
 * [Grace Cathedral](https://vincentwoo.com/3d/grace_cathedral) - Explore the interior and exterior of the famous San Francisco landmark.
 * [GSplat Share](https://gsplat.org/) - Share your splats with optional time-limited and password-protected links.
@@ -303,4 +304,4 @@ Please see [CONTRIBUTING](https://github.com/playcanvas/awesome-playcanvas/blob/
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
